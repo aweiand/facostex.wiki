@@ -1,0 +1,3 @@
+Welcome to the facostex wiki!
+
+Acesse o menu lateral para ver as opções...
